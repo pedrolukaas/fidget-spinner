@@ -1,0 +1,25 @@
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container img{
+    width: 250px;
+
+    animation: girar 3s linear infinite;
+}
+
+@keyframes girar{
+
+    from{
+        transform: rotate(0deg);
+    }
+
+    to{
+        transform: rotate(360deg);
+    }
+
+}
